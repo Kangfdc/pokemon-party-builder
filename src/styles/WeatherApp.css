@@ -1,0 +1,16 @@
+/* 대시보드 메인 컨테이너 */
+.weather-container {
+  padding: 20px;
+  max-width: 400px;
+  margin: auto;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* 셀렉트 박스 스타일 */
+.city-select {
+  padding: 5px;
+  font-size: 16px;
+  margin-left: 10px;
+}
